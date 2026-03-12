@@ -45,6 +45,11 @@ Download Dataset:
 [ [  https://drive.google.com/file/d/11U--SeNf2WsXwo3DgNleGOKIVt-W2Ci1/view?usp=sharing, https://drive.google.com/file/d/1C0TWkmaC316fHrsUCB5FLPioWO97QaU9/view?usp=sharing, https://drive.google.com/file/d/1D2dh8rpNa4fSI16bD0lXQj_1qWFA8Z13/view?usp=sharing, https://drive.google.com/file/d/1HDiDuGAtVNSR8F7lgz-LLwhBJWVv5fqD/view?usp=sharing, https://drive.google.com/file/d/1MTOfL2SPfXjHTPh3KPVSw5FEBGjF-p-z/view?usp=sharing, https://drive.google.com/file/d/1RTlLp7l_9DrWH2ok0pKxKQrU6c907HmK/view?usp=sharing, https://drive.google.com/file/d/1_ZNo5JgtM3evJt9qzjLicK-_Fm0VSHVq/view?usp=sharing, https://drive.google.com/file/d/1lE1C3nj-q0r4w2KpbBJk3l9wAZlue5rG/view?usp=sharing, https://drive.google.com/file/d/1saE23npzHmSxdRO8A4ZULmITPsOLSQoy/view?usp=sharing, https://drive.google.com/file/d/1t9MHAA83m1s2nz1HIxQxqYkNpsy7B_bR/view?usp=sharing, https://drive.google.com/file/d/1x8BGzJ9yoyP6OEA9m6bwdliP1FKzP25k/view?usp=sharing](https://drive.google.com/drive/folders/1xfaYVbjUnsBh63aQv6IxpyRvqArT8XU5?usp=sharing)
 
 
+##  Dashboard Of Project
+
+ https://2d9672531ee0925e94.gradio.live/
+
+ 
 ## 👩‍💻 Author
 Riya Yadav 
 B.Tech IT Student
